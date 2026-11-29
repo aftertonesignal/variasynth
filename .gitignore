@@ -1,0 +1,19 @@
+/build/
+/build-*/
+/artifacts/
+/.toolchains/
+*.DS_Store
+/IMG_2504.png
+
+# Portable coding-agent guidance is committed under .agents/ and AGENTS.md.
+# Root CLAUDE.md is a committed symlink to AGENTS.md so provider-specific
+# discovery resolves to that one canonical file. Provider settings
+# directories and local state remain workstation-only.
+/.claude/
+/.codex/
+
+# Local working notes.
+/HANDOFF.md
+/JOURNAL.md
+/planning/
+/docs/handoff-*.md
