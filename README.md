@@ -1,5 +1,11 @@
 # Variasynth
 
+<p align="center">
+  <img src="docs/images/controller.png" width="640" alt="The Variasynth controller editing one Part: the Program display, the four Machines, and the Excitation, Resonance, and Output/Filter parameter families">
+  <br>
+  <em>The companion controller, editing one of the instrument's four Parts.</em>
+</p>
+
 Variasynth is a four-Part melody machine for one Daisy Seed3, built to be
 sequenced and hyper-played. Four MIDI Parts share eight fixed voice slots at
 48 kHz. Its catalog is four Machines:
