@@ -4,6 +4,10 @@
 **Status:** host candidate passed; **nothing installed on hardware**; every
 firmware change below is unverified on a Seed
 
+This source was installed on Seed 1 on 2026-11-30. What that established, and
+what it did not, is in
+[the installation record](2026-11-30-seed1-candidate-install.md).
+
 Stringline's loop was redesigned later the same day. The built images, test
 counts, and `render_demo` hash below describe the tree before that; the
 current ones, and everything about Stringline, are in

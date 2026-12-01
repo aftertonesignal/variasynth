@@ -389,8 +389,10 @@ crossover rises with the control: near D2 at the default 0.35, A2 at 0.48,
 and G3 at 0.72, and below the keyboard at zero. The evidence and the
 comparison are in
 [the redesign record](experiments/2026-11-29-stringline-loop-redesign.md).
-The redesign is host-verified source; it is not in any installed image and has
-not been heard.
+The redesign was installed on a board on 2026-11-30 and is not yet accepted.
+Its pitch and level have not been measured there and it has not been
+auditioned; see
+[the installation record](experiments/2026-11-30-seed1-candidate-install.md).
 
 Introduced at source `dd89239` and retained at `f396b83`, each pitch owns one
 repeatable excitation-noise identity.

@@ -30,15 +30,18 @@ not a product, and there is no prebuilt image and no installer.
   common output filter, pan and stereo motion, a typed Program and Performance
   state protocol over MIDI, restoration of the last applied Performance after
   power loss, and a JUCE controller with a patch library.
-- **What has run on hardware.** The most recent installation recorded here is
-  dated 2026-08-15; see the records of that date under
-  [`docs/experiments/`](docs/experiments/) for what it passed and what it left
-  open. Source changes after it have passed host tests and firmware builds and
-  **have not run on a board**: a
+- **What has run on hardware.** The current source was installed on a board
+  on 2026-11-30 and is **not yet accepted**. It boots, attests, and restores a
+  stored Performance. On the heaviest declared test it exceeded the
+  complete-callback load limit, 72% against 70%, and its pitch, level, and
+  listening checks have not been run. See
+  [the installation record](docs/experiments/2026-11-30-seed1-candidate-install.md).
+  That source carries a
   [source review](docs/experiments/2026-11-29-host-review-candidates.md)
   and a
-  [redesigned Stringline loop](docs/experiments/2026-11-29-stringline-loop-redesign.md).
-  Nothing in this README describes the state of any device.
+  [redesigned Stringline loop](docs/experiments/2026-11-29-stringline-loop-redesign.md),
+  neither proven on hardware beyond that record. Nothing in this README
+  describes the current state of any device.
 - **Where it was developed.** Apple-silicon macOS. The toolchain bootstrap
   supports only that host, and the controller and the audio and MIDI tools use
   CoreAudio and CoreMIDI. Other hosts are untested.

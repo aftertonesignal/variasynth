@@ -290,7 +290,9 @@ A discovery or query that draws `Busy` is repeated by the controller after
 device that stays busy still ends in the ordinary timeout.
 
 These rules are implemented in current source and covered by host
-regressions. They have not been installed on, or observed on, hardware.
+regressions. They are in the image installed on 2026-11-30, which accepted
+one Program update from the controller. The rules themselves have not been
+exercised on hardware.
 
 ## Firmware publication boundary
 

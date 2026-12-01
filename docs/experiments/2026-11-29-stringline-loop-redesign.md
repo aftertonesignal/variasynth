@@ -5,6 +5,10 @@
 heard**. Render load on a Seed, level by ear, and the sound of every changed
 control are all still owed.
 
+This source was installed on Seed 1 on 2026-11-30. What that established, and
+what it did not, is in
+[the installation record](2026-11-30-seed1-candidate-install.md).
+
 ## Question
 
 Can Stringline's loop be rebuilt inside its existing eight parameters, its

@@ -1067,8 +1067,10 @@ is in the experiment record, with an independent double-precision reference in
 `tools/stringline_reference.cpp`.
 
 **Disposition: independent derivation implemented and host-accepted as
-source.** It is not installed, has not been heard, and has no hardware load
-measurement. This record is engineering provenance, not legal clearance.
+source.** It was installed on a board on 2026-11-30, where eight voices
+stayed within the load limits. Its pitch and level have not been measured on
+hardware and it has not been auditioned. This record is engineering
+provenance, not legal clearance.
 
 ## Required record for future Structures
 
